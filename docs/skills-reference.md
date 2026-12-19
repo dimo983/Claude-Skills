@@ -1,6 +1,6 @@
 # Skills Reference
 
-Complete reference for **411 skills across 21 domains**. Each skill is a self-contained package with documentation (`SKILL.md`), Python CLI tools (`scripts/`), knowledge bases (`references/`), and user templates (`assets/`).
+Complete reference for **414 skills across 21 domains**. Each skill is a self-contained package with documentation (`SKILL.md`), Python CLI tools (`scripts/`), knowledge bases (`references/`), and user templates (`assets/`).
 
 > **Note:** The per-domain tables below are the canonical listing and are generated against `cli/skills.json`. The dated *Additions* sections that follow are a historical changelog — the skills they mention also appear in their domain table.
 
@@ -343,7 +343,7 @@ Strategic decision-making for executive leadership.
 | [general-counsel-advisor](https://github.com/borghei/Claude-Skills/blob/main/c-level-advisor/general-counsel-advisor/SKILL.md) | Legal risk register, contract portfolio analysis, regulatory calendar | 3 |
 | [vpe-advisor](https://github.com/borghei/Claude-Skills/blob/main/c-level-advisor/vpe-advisor/SKILL.md) | Engineering org health, DORA/DevEx dashboards, capacity planning | 3 |
 
-## Marketing (46)
+## Marketing (47)
 
 Data-driven marketing with Python automation tools.
 
@@ -364,6 +364,7 @@ Data-driven marketing with Python automation tools.
 | [brand-guidelines](https://github.com/borghei/Claude-Skills/blob/main/marketing/brand-guidelines/SKILL.md) | Brand identity systems, style guides, voice & tone | - |
 | [cold-email](https://github.com/borghei/Claude-Skills/blob/main/marketing/cold-email/SKILL.md) | Cold outreach, personalization, sequences, deliverability | - |
 | [content-humanizer](https://github.com/borghei/Claude-Skills/blob/main/marketing/content-humanizer/SKILL.md) | Natural writing patterns, AI detection avoidance, authenticity | - |
+| [humanizer](https://github.com/dimo983/claude-skills/blob/main/marketing/humanizer/SKILL.md) | Rewrite AI-sounding prose without changing meaning (from blader/humanizer, MIT) | - |
 | [content-production](https://github.com/borghei/Claude-Skills/blob/main/marketing/content-production/SKILL.md) | Content ops, editorial calendar, workflow management | - |
 | [content-strategy](https://github.com/borghei/Claude-Skills/blob/main/marketing/content-strategy/SKILL.md) | Content pillars, audience research, funnel mapping | - |
 | [copywriting](https://github.com/borghei/Claude-Skills/blob/main/marketing/copywriting/SKILL.md) | Persuasive writing, PAS, AIDA, BAB frameworks, review mining into a message map | - |
@@ -738,7 +739,7 @@ Internal operating machinery — capacity, process, vendors, spend, and internal
 | [internal-comms](https://github.com/borghei/Claude-Skills/blob/main/business-operations/internal-comms/SKILL.md) | Sequence and pressure-test reorg, policy, and product announcements | 3 |
 | [knowledge-ops](https://github.com/borghei/Claude-Skills/blob/main/business-operations/knowledge-ops/SKILL.md) | Knowledge-base staleness, ownership gaps, orphans, duplication, findability | 3 |
 
-## Research (4)
+## Research (6)
 
 Academic and formal research work — systematic reviews, funding, IP, and intelligence briefings. Distinct from [Research Ops](#research-ops-5), which is the applied/operational side.
 
@@ -746,6 +747,8 @@ Academic and formal research work — systematic reviews, funding, IP, and intel
 |-------|-------------|-------|
 | [litreview](https://github.com/borghei/Claude-Skills/blob/main/research/litreview/SKILL.md) | PRISMA-aligned search strategy, source quality scoring, thematic synthesis | 3 |
 | [grants](https://github.com/borghei/Claude-Skills/blob/main/research/grants/SKILL.md) | Funder fit scoring, proposal structure validation, budget realism checks | 3 |
+| [grant-section-writer](https://github.com/dimo983/claude-skills/blob/main/research/grant-section-writer/SKILL.md) | Six section playbooks (need, design, evaluation, capacity, budget, call checklist) with a KA220 field mapping | - |
+| [erasmus-evaluator](https://github.com/dimo983/claude-skills/blob/main/research/erasmus-evaluator/SKILL.md) | Erasmus+ KA220 mock evaluation, work-plan consistency, form-text lint | 3 |
 | [patent](https://github.com/borghei/Claude-Skills/blob/main/research/patent/SKILL.md) | Prior-art search planning, claim landscape mapping, patentability scoring | 3 |
 | [dossier](https://github.com/borghei/Claude-Skills/blob/main/research/dossier/SKILL.md) | Dossier outlines, source triangulation, fact/inference separation | 3 |
 

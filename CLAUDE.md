@@ -6,7 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 This is the **universal AI skills library** — reusable, production-ready skill packages that bundle domain expertise, best practices, analysis tools, and strategic frameworks. Works with every major AI coding assistant: Claude Code, Cursor, Copilot, Codex, Gemini CLI, Windsurf, Cline, Aider, Goose, and more.
 
-**Current Scope:** 411 production-ready skills across 21 domains with 1,099 Python automation tools, 16 agents, 26 slash commands, 21 compound sub-skills, and 6 CI/CD workflows. **Project Management is the most-used domain (74 skills: discovery, delivery, career growth, strategy frameworks, GTM, modern AI/growth PM, integrations).**
+**Current Scope:** 414 production-ready skills across 21 domains with 1,102 Python automation tools, 16 agents, 26 slash commands, 21 compound sub-skills, and 6 CI/CD workflows. **Project Management is the most-used domain (74 skills: discovery, delivery, career growth, strategy frameworks, GTM, modern AI/growth PM, integrations).**
 
 **Key Distinction**: This is NOT a traditional application. It's a library of skill packages meant to be extracted and deployed by users into their AI coding workflows.
 
@@ -32,7 +32,7 @@ This repository uses **modular documentation**. For domain-specific guidance, se
 | **Personal Productivity** | [personal-productivity/CLAUDE.md](personal-productivity/CLAUDE.md) | 14 skills: resume, lead-research, meeting-insights, naming, invoices, email triage, calendar prep, investor update, pitch deck, weekly review |
 | **Documents** | [documents/CLAUDE.md](documents/CLAUDE.md) | 4 skills: docx, pdf, pptx, xlsx audit (stdlib-only OOXML parsing) |
 | **Vertical Advisors** | [vertical-advisors/CLAUDE.md](vertical-advisors/CLAUDE.md) | 7 skills: fintech, healthtech, edtech, ecommerce, proptech, climate-tech, marketplace strategic advisors |
-| **Research** | [research/CLAUDE.md](research/CLAUDE.md) | 4 skills: litreview (systematic reviews), grants (proposal architecture), patent (prior art + landscape), dossier (intelligence briefings) |
+| **Research** | [research/CLAUDE.md](research/CLAUDE.md) | 6 skills: litreview (systematic reviews), grants (proposal architecture), grant-section-writer (section playbooks), erasmus-evaluator (KA220 mock evaluation), patent (prior art + landscape), dossier (intelligence briefings) |
 | **Research Ops** | [research-ops/CLAUDE.md](research-ops/CLAUDE.md) | 4 skills: market research, product research, clinical research operations, research finance — applied/operational, distinct from academic `research/` |
 | **Business Operations** | [business-operations/CLAUDE.md](business-operations/CLAUDE.md) | 6 skills: capacity planning, process mapping, vendor management, internal comms, knowledge ops, procurement optimization |
 | **Markdown-HTML** | [markdown-html/CLAUDE.md](markdown-html/CLAUDE.md) | 4 skills: md-document, md-slides, md-review gate, design-system — markdown→HTML publishing (stdlib only, zero network) |
@@ -56,11 +56,11 @@ claude-code-skills/
 ├── agents/
 │   └── README.md              # index of the 16 agents (they live in each domain's agents/ folder)
 ├── engineering/               # 100 engineering skills + 3 compound sub-skill systems
-├── marketing/                 # 46 marketing skills + Python tools (incl. aeo)
+├── marketing/                 # 47 marketing skills + Python tools (incl. aeo, humanizer)
 ├── product-team/              # 15 product skills + Python tools (incl. design-direction; Tier 2: product-analytics, apple-hig-expert, research-summarizer, spec-to-repo, roadmap-communicator)
 ├── project-management/        # 74 PM skills (most-used domain) — role-based, discovery/, execution/, career/, strategy-frameworks/ (Tier 3), gtm/ (Tier 3), linear-expert, notion-pm
 ├── c-level-advisor/           # 31 C-level advisory skills + Python tools (Tier 2: CAIO, CDO, CCO, GC, VPE advisors)
-├── research/                  # 4 research skills (Tier 2) — litreview, grants, patent, dossier
+├── research/                  # 6 research skills — litreview, grants, grant-section-writer, erasmus-evaluator, patent, dossier
 ├── research-ops/              # 5 applied research ops skills — market, product, clinical, research-finance, synthetic-buyer-panel
 ├── business-operations/       # 6 business ops skills — capacity, process, vendor, comms, knowledge, procurement
 ├── markdown-html/             # 4 markdown→HTML publishing skills — document, slides, review gate, design-system
@@ -146,7 +146,7 @@ mkdocs build                                  # 1. docs/ -> site/  (CLEANS site/
 git checkout HEAD -- site/index.html \
                      site/css/style.css \
                      site/js/main.js          # 2. restore the hand-maintained landing page
-python3 scripts/generate_site.py              # 3. skills.json -> 411 skill + 21 domain pages
+python3 scripts/generate_site.py              # 3. skills.json -> 414 skill + 21 domain pages
 ```
 
 - **`mkdocs build` wipes `site/` before writing.** It must run first, never last.
@@ -233,7 +233,8 @@ hand-maintained `site/index.html`.
 
 **Last Updated:** December 2026
 **Version:** 5.1.0
-**Status:** 411 skills, 16 agents, 26 commands, 21 sub-skills, 21 domains (incl. workflow meta-skills), Gemini CLI support. Engineering domain adds 4 AI-modernization skills (extended-thinking-architect, batch-api-orchestrator, computer-use-automation, agentic-evaluation-framework) + memory-tool/context-editing/reasoning-effort/caching upgrades to context-engine, llm-cost-optimizer, agent-workflow-designer, mcp-server-builder. Cross-platform surface unified — one `build_manifest.py` run regenerates `cli/skills.json`, `registry.json`, `.gemini/skills-index.json`, and the website catalog `skills.json`; all 21 domains install as Claude Code plugins; Cursor `.cursor/rules/*.mdc` added. PM domain expanded to 74 skills with career track, AI/ML PRD, activation funnels, feature flags, post-mortems, customer feedback triage, pricing PRDs, Linear/Notion/Productboard integrations, strategy frameworks (BMC/lean/SWOT/Porter's/Ansoff), and GTM (gtm-strategy/ICP).
+**Status:** 414 skills, 16 agents, 26 commands, 21 sub-skills, 21 domains (incl. workflow meta-skills), Gemini CLI support. Engineering domain adds 4 AI-modernization skills (extended-thinking-architect, batch-api-orchestrator, computer-use-automation, agentic-evaluation-framework) + memory-tool/context-editing/reasoning-effort/caching upgrades to context-engine, llm-cost-optimizer, agent-workflow-designer, mcp-server-builder. Cross-platform surface unified — one `build_manifest.py` run regenerates `cli/skills.json`, `registry.json`, `.gemini/skills-index.json`, and the website catalog `skills.json`; all 21 domains install as Claude Code plugins; Cursor `.cursor/rules/*.mdc` added. PM domain expanded to 74 skills with career track, AI/ML PRD, activation funnels, feature flags, post-mortems, customer feedback triage, pricing PRDs, Linear/Notion/Productboard integrations, strategy frameworks (BMC/lean/SWOT/Porter's/Ansoff), and GTM (gtm-strategy/ICP).
+- **Recent additions (December 2026) — proposal writing (3 skills, 3 stdlib tools):** `research/erasmus-evaluator` (KA220 mock evaluation: sub-criterion ratings → 25/30/20/25 scores and thresholds, master-plan consistency, form-text lint), `research/grant-section-writer` (six section playbooks vendored from darylalim/grant-writer-agent, MIT, with a KA220 field mapping), `marketing/humanizer` (vendored from blader/humanizer, MIT).
 - **Recent additions (November 2026) — interface design (3 skills, 22 stdlib tools):** `product-team/design-direction` (brief → design-system spec: 50 product types, 18 style directions, 22 palettes with computed WCAG contrast, type pairings, motion map, page patterns; extracts and audits real CSS themes incl. `oklch()`/HSL channels), `engineering/marketing-site-builder` (sites that don't look generic; copy-tell, consistency-budget, style, access and page gates plus `finish_gate.py` with waivers and round limits), `engineering/interface-refinement` (19 commands — critique, audit, polish, distill, harden, typeset … — a product/design context file, and a 54-rule static detector for generic AI-looking UI across HTML/CSS/JSX/Vue/Svelte). `marketing/landing-page-generator` reworked: no vague CTAs or invented proof, tools exit 0/1/2.
 - **Recent additions (November 2026) — founder toolkit (3 skills, 5 stdlib tools):** `finance/launch-economics` (unit economics, break-even, year-one cash, VIABLE / UNCONFIRMED / NOT YET verdict that refuses VIABLE on simulated demand), `research-ops/synthetic-buyer-panel` (seeded persona cards, buy-rate/objection/price-corridor tally, no imputation, fails under 90% coverage), `business-growth/offer-design` (offer stack, guarantee affordability, verifiable urgency scorer).
 - **Recent additions (November 2026) — 12 agent-workflow skills (24 stdlib tools):** engineering `bug-diagnosis`, `deep-module-design`, `domain-modeling`, `pr-description-writer`, `git-guardrails` (PreToolUse hook that blocks destructive git, exit 2) and `human-step-wizard`; PM `discovery/plan-grilling`, `execution/wayfinder`, `execution/issue-triage`, `execution/decision-questionnaire`; personal-productivity `learning-workspace`; workflow `session-retro`. Fold-ins: two-axis spec-fidelity review in `code-reviewer`, conversation→spec and implement-from-spec loops in `spec-driven-workflow`, tracer-bullet slicing in `spec-to-repo` and `backlog-refinement`, writing-for-agents (`disable-model-invocation`) in `write-a-skill`, background-agent mode in `handoff`, repo research notes in `dossier`. Fixed `claude-code-mastery` hooks cookbook: PreToolUse blocks on exit 2, not exit 1.

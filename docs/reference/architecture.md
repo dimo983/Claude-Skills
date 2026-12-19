@@ -67,7 +67,7 @@ Sixteen `cs-*` Claude Code agents ship inside the domain plugin whose skills the
 
 | File | Purpose |
 |---|---|
-| `skills.json` | Machine-readable catalog of all 411 skills with metadata |
+| `skills.json` | Machine-readable catalog of all 414 skills with metadata |
 | `CHANGELOG.md` | Version history and release notes |
 | `CONTRIBUTING.md` | Contribution guidelines |
 | `LICENSE` | MIT + Commons Clause license |

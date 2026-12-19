@@ -1,0 +1,175 @@
+{
+  "project_title": "Sample KA220-HED plan",
+  "lump_sum_eur": 250000,
+  "duration_months": 24,
+  "partners": [
+    {
+      "id": "P1",
+      "name": "Coordinator University",
+      "country": "MK",
+      "type": "HEI"
+    },
+    {
+      "id": "P2",
+      "name": "Partner University",
+      "country": "IT",
+      "type": "HEI"
+    },
+    {
+      "id": "P3",
+      "name": "Training SME",
+      "country": "EE",
+      "type": "SME",
+      "newcomer": true
+    },
+    {
+      "id": "P4",
+      "name": "Regional NGO",
+      "country": "GR",
+      "type": "NGO"
+    }
+  ],
+  "work_packages": [
+    {
+      "id": "WP1",
+      "title": "Project management",
+      "lead": "P1",
+      "management": true,
+      "budget_eur": 40000,
+      "activities": [
+        {
+          "id": "A1.1",
+          "lead": "P1",
+          "start_month": 1,
+          "end_month": 24,
+          "amount_eur": 25000
+        },
+        {
+          "id": "A1.2",
+          "lead": "P2",
+          "start_month": 1,
+          "end_month": 24,
+          "amount_eur": 15000
+        }
+      ]
+    },
+    {
+      "id": "WP2",
+      "title": "Needs analysis and framework",
+      "lead": "P2",
+      "budget_eur": 50000,
+      "activities": [
+        {
+          "id": "A2.1",
+          "lead": "P2",
+          "start_month": 1,
+          "end_month": 6,
+          "amount_eur": 30000
+        },
+        {
+          "id": "A2.2",
+          "lead": "P4",
+          "start_month": 4,
+          "end_month": 8,
+          "amount_eur": 20000
+        }
+      ]
+    },
+    {
+      "id": "WP3",
+      "title": "Course and materials",
+      "lead": "P1",
+      "budget_eur": 90000,
+      "activities": [
+        {
+          "id": "A3.1",
+          "lead": "P1",
+          "start_month": 9,
+          "end_month": 16,
+          "amount_eur": 60000
+        },
+        {
+          "id": "A3.2",
+          "lead": "P3",
+          "start_month": 12,
+          "end_month": 18,
+          "amount_eur": 30000
+        }
+      ]
+    },
+    {
+      "id": "WP4",
+      "title": "Pilots and dissemination",
+      "lead": "P3",
+      "budget_eur": 70000,
+      "activities": [
+        {
+          "id": "A4.1",
+          "lead": "P3",
+          "start_month": 17,
+          "end_month": 22,
+          "amount_eur": 45000
+        },
+        {
+          "id": "A4.2",
+          "lead": "P4",
+          "start_month": 20,
+          "end_month": 24,
+          "amount_eur": 25000
+        }
+      ]
+    }
+  ],
+  "budget_by_partner": {
+    "P1": 85000,
+    "P2": 60000,
+    "P3": 60000,
+    "P4": 45000
+  },
+  "results": [
+    {
+      "id": "R2.1",
+      "produced_in": "A2.1",
+      "month_ready": 6,
+      "used_in": [
+        {
+          "activity": "A3.1",
+          "month_needed": 9
+        }
+      ]
+    },
+    {
+      "id": "R3.1",
+      "produced_in": "A3.1",
+      "month_ready": 16,
+      "used_in": [
+        {
+          "activity": "A4.1",
+          "month_needed": 17
+        }
+      ]
+    }
+  ],
+  "targets": {
+    "students_piloting": 120,
+    "staff_trained": 40,
+    "multiplier_attendees": 150
+  },
+  "mentions": [
+    {
+      "location": "Summary",
+      "key": "students_piloting",
+      "value": 120
+    },
+    {
+      "location": "WP4 description",
+      "key": "staff_trained",
+      "value": 40
+    },
+    {
+      "location": "Impact - assessment",
+      "key": "multiplier_attendees",
+      "value": 150
+    }
+  ]
+}

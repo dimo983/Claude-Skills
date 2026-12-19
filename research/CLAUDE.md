@@ -5,7 +5,7 @@ patent, and market intelligence work. Distinct from `product-team/`
 user research (which focuses on customer behavior) and `marketing/`
 competitive analysis (which focuses on positioning).
 
-## Research Skills Overview (4 skills)
+## Research Skills Overview (6 skills)
 
 - **litreview/** — academic/professional literature review: search strategy,
   source assessment, synthesis, citation management. Use when conducting
@@ -17,6 +17,15 @@ competitive analysis (which focuses on positioning).
   writing a grant proposal, evaluating funder fit, or auditing a draft
   for competitiveness.
 
+- **grant-section-writer/** — six section-writing playbooks (call checklist,
+  need, project design, evaluation, capacity, budget) vendored from
+  darylalim/grant-writer-agent (MIT), with a mapping to Erasmus+ KA220 fields.
+  No scripts.
+
+- **erasmus-evaluator/** — Erasmus+ KA220 mock evaluation: sub-criterion
+  ratings to criterion scores and thresholds, master-plan consistency
+  (budget, months, dependencies, figures), form-text lint.
+
 - **patent/** — patent research and IP landscape mapping: prior art
   search, claim mapping, landscape visualization, freedom-to-operate
   assessment. Use when conducting prior-art searches, mapping IP
@@ -27,7 +36,7 @@ competitive analysis (which focuses on positioning).
   reliability scoring. Use when building a deal-prep dossier, executive
   briefing, market-entry analysis, or due-diligence overview.
 
-**Total Tools:** 12 Python automation tools (stdlib only)
+**Total Tools:** 15 Python automation tools (stdlib only)
 
 ## Common Patterns
 
@@ -62,4 +71,4 @@ Each skill must:
 ---
 
 **Last Updated:** May 2026
-**Skills Deployed:** 4/4 research skills (Tier 2)
+**Skills Deployed:** 6 research skills

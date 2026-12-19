@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "updated": "2026-12-03T19:10:56+00:00",
-  "total_skills": 411,
+  "updated": "2026-12-19T14:33:07+00:00",
+  "total_skills": 414,
   "skills": [
     {
       "name": "a11y-audit",
@@ -2294,6 +2294,20 @@
         "acquisition",
         "retention",
         "viral"
+      ]
+    },
+    {
+      "name": "humanizer",
+      "description": "Rewrite AI-sounding text so it reads like the writer without changing what it says. Use when editing or reviewing prose for AI tells: not-X-but-Y contrasts, one-line closers, staged openers, forced triads, dashes everywhere, inflated claims, sales language, stock AI words, bold labels, or filler.",
+      "domain": "marketing",
+      "path": "marketing/humanizer/SKILL.md",
+      "tools": [],
+      "tags": [
+        "writing",
+        "editing",
+        "humanizer",
+        "ai-patterns",
+        "style"
       ]
     },
     {
@@ -6727,6 +6741,42 @@
         "briefing",
         "research-note",
         "primary-sources"
+      ]
+    },
+    {
+      "name": "erasmus-evaluator",
+      "description": "Pre-evaluate an Erasmus+ KA220 Cooperation Partnership proposal the way an expert evaluator scores it: rate every award sub-criterion with quoted evidence, score against the 25/30/20/25 criteria and thresholds, check the work plan and budget for consistency, and lint the form text before submission. Use when reviewing a KA220 draft, writing evaluator-style comments, or checking figures, budget and character limits.",
+      "domain": "research",
+      "path": "research/erasmus-evaluator/SKILL.md",
+      "tools": [
+        "award_criteria_scorer.py",
+        "form_text_linter.py",
+        "plan_consistency_checker.py"
+      ],
+      "tags": [
+        "erasmus",
+        "ka220",
+        "eu-funding",
+        "proposal-review",
+        "evaluation",
+        "grants",
+        "consistency"
+      ]
+    },
+    {
+      "name": "grant-section-writer",
+      "description": "Draft the core sections of any grant proposal one at a time: requirements checklist from the call, statement of need, project design, evaluation plan, organisational capacity and sustainability, budget justification. Marks unknown facts as [NEEDS INPUT] instead of inventing them. Use when drafting or rewriting a proposal section, including mapped Erasmus+ KA220 fields.",
+      "domain": "research",
+      "path": "research/grant-section-writer/SKILL.md",
+      "tools": [],
+      "tags": [
+        "grants",
+        "proposal-writing",
+        "statement-of-need",
+        "logic-model",
+        "evaluation-plan",
+        "budget",
+        "erasmus"
       ]
     },
     {
