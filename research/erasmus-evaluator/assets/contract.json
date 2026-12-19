@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "runs": [
+    {
+      "tool": "scripts/award_criteria_scorer.py",
+      "args": [
+        "assets/sample_ratings.json"
+      ],
+      "exit": 0
+    },
+    {
+      "tool": "scripts/award_criteria_scorer.py",
+      "args": [
+        "assets/flawed_ratings.json"
+      ],
+      "exit": 1
+    },
+    {
+      "tool": "scripts/award_criteria_scorer.py",
+      "args": [
+        "assets/malformed_ratings.json"
+      ],
+      "exit": 2
+    },
+    {
+      "tool": "scripts/award_criteria_scorer.py",
+      "args": [
+        "assets/flawed_ratings.json",
+        "--format",
+        "json"
+      ],
+      "exit": 1,
+      "json": true
+    },
+    {
+      "tool": "scripts/plan_consistency_checker.py",
+      "args": [
+        "assets/sample_plan.json"
+      ],
+      "exit": 0
+    },
+    {
+      "tool": "scripts/plan_consistency_checker.py",
+      "args": [
+        "assets/flawed_plan.json"
+      ],
+      "exit": 1
+    },
+    {
+      "tool": "scripts/plan_consistency_checker.py",
+      "args": [
+        "assets/malformed_plan.json"
+      ],
+      "exit": 2
+    },
+    {
+      "tool": "scripts/plan_consistency_checker.py",
+      "args": [
+        "assets/flawed_plan.json",
+        "--format",
+        "json"
+      ],
+      "exit": 1,
+      "json": true
+    },
+    {
+      "tool": "scripts/form_text_linter.py",
+      "args": [
+        "assets/sample_form.md"
+      ],
+      "exit": 0
+    },
+    {
+      "tool": "scripts/form_text_linter.py",
+      "args": [
+        "assets/flawed_form.md",
+        "--forbid",
+        "OLDPROJECT"
+      ],
+      "exit": 1
+    },
+    {
+      "tool": "scripts/form_text_linter.py",
+      "args": [
+        "assets/malformed_form.md"
+      ],
+      "exit": 2
+    },
+    {
+      "tool": "scripts/form_text_linter.py",
+      "args": [
+        "assets/flawed_form.md",
+        "--format",
+        "json"
+      ],
+      "exit": 1,
+      "json": true
+    }
+  ]
+}

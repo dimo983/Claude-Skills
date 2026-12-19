@@ -1,0 +1,160 @@
+{
+  "proposal_title": "Flawed draft",
+  "call_year": 2027,
+  "ratings": [
+    {
+      "id": "R1",
+      "rating": 2,
+      "evidence": "general statements only",
+      "location": "",
+      "fix": ""
+    },
+    {
+      "id": "R2",
+      "rating": 2,
+      "evidence": "general statements only",
+      "location": "",
+      "fix": ""
+    },
+    {
+      "id": "R3",
+      "rating": 1,
+      "evidence": "general statements only",
+      "location": "Needs analysis, para 2",
+      "fix": "Add sourced figures (source, year) and one gap per partner."
+    },
+    {
+      "id": "R4",
+      "rating": 2,
+      "evidence": "general statements only",
+      "location": "",
+      "fix": ""
+    },
+    {
+      "id": "R5",
+      "rating": 2,
+      "evidence": "general statements only",
+      "location": "",
+      "fix": ""
+    },
+    {
+      "id": "R6",
+      "rating": 1,
+      "evidence": "general statements only",
+      "location": "Priorities",
+      "fix": "Describe how EU values are built into activities (reflection sessions in WP4)."
+    },
+    {
+      "id": "D1",
+      "rating": 3,
+      "evidence": "Form section for D1 gives a concrete mechanism with a number and owner (quoted).",
+      "location": "",
+      "fix": ""
+    },
+    {
+      "id": "D2",
+      "rating": 3,
+      "evidence": "Form section for D2 gives a concrete mechanism with a number and owner (quoted).",
+      "location": "",
+      "fix": ""
+    },
+    {
+      "id": "D3",
+      "rating": 3,
+      "evidence": "Form section for D3 gives a concrete mechanism with a number and owner (quoted).",
+      "location": "",
+      "fix": ""
+    },
+    {
+      "id": "D4",
+      "rating": 3,
+      "evidence": "Form section for D4 gives a concrete mechanism with a number and owner (quoted).",
+      "location": "",
+      "fix": ""
+    },
+    {
+      "id": "D5",
+      "rating": 3,
+      "evidence": "Form section for D5 gives a concrete mechanism with a number and owner (quoted).",
+      "location": "",
+      "fix": ""
+    },
+    {
+      "id": "D6",
+      "rating": 3,
+      "evidence": "Form section for D6 gives a concrete mechanism with a number and owner (quoted).",
+      "location": "",
+      "fix": ""
+    },
+    {
+      "id": "D7",
+      "rating": 3,
+      "evidence": "Form section for D7 gives a concrete mechanism with a number and owner (quoted).",
+      "location": "",
+      "fix": ""
+    },
+    {
+      "id": "D8",
+      "rating": 3,
+      "evidence": "Form section for D8 gives a concrete mechanism with a number and owner (quoted).",
+      "location": "",
+      "fix": ""
+    },
+    {
+      "id": "P1",
+      "rating": 3,
+      "evidence": "Form section for P1 gives a concrete mechanism with a number and owner (quoted).",
+      "location": "",
+      "fix": ""
+    },
+    {
+      "id": "P2",
+      "rating": 3,
+      "evidence": "Form section for P2 gives a concrete mechanism with a number and owner (quoted).",
+      "location": "",
+      "fix": ""
+    },
+    {
+      "id": "P3",
+      "rating": 3,
+      "evidence": "Form section for P3 gives a concrete mechanism with a number and owner (quoted).",
+      "location": "",
+      "fix": ""
+    },
+    {
+      "id": "P4",
+      "rating": 3,
+      "evidence": "Form section for P4 gives a concrete mechanism with a number and owner (quoted).",
+      "location": "",
+      "fix": ""
+    },
+    {
+      "id": "I1",
+      "rating": 2,
+      "evidence": "general statements only",
+      "location": "",
+      "fix": ""
+    },
+    {
+      "id": "I2",
+      "rating": 2,
+      "evidence": "general statements only",
+      "location": "",
+      "fix": ""
+    },
+    {
+      "id": "I3",
+      "rating": 3,
+      "evidence": "yes",
+      "location": "",
+      "fix": ""
+    },
+    {
+      "id": "I4",
+      "rating": 2,
+      "evidence": "general statements only",
+      "location": "",
+      "fix": ""
+    }
+  ]
+}

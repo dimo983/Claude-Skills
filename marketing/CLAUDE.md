@@ -1,8 +1,8 @@
 # Marketing Skills - Claude Code Guidance
 
-This guide covers the 46 production-ready marketing skills across content, SEO/AEO, demand gen, growth, PR, and analytics, plus Python automation tools.
+This guide covers the 47 production-ready marketing skills across content, SEO/AEO, demand gen, growth, PR, and analytics, plus Python automation tools.
 
-## Marketing Skills Overview (46 skills)
+## Marketing Skills Overview (47 skills)
 
 **Core (highlighted; full inventory under `marketing/`):**
 1. **content-creator/** - Content creation, brand voice, SEO optimization (2 Python tools)
@@ -16,6 +16,7 @@ This guide covers the 46 production-ready marketing skills across content, SEO/A
 
 **AI-era compliance & paid AI placements:**
 - **ai-content-disclosure/** *(Sep 2026)* — Disclosure checks for AI-generated/assisted marketing content and reviews: EU AI Act Art. 50, FTC Reviews Rule (16 CFR 465) and Endorsement Guides, EU/UK fake-review law, New York synthetic performer law, platform AI labels (2 Python tools: disclosure checker, review authenticity linter — both exit 2 on unresolved high-risk items; not legal advice)
+- **humanizer/** *(Dec 2026)* — Rewrite AI-sounding prose so it reads like the writer without changing what it says. Vendored unchanged from blader/humanizer (MIT, (c) 2025 Siqi Chen); English only, no scripts. Pair with content-humanizer for measurable checks.
 - **conversational-ads/** *(Sep 2026)* — Planning, copy and incrementality measurement for ads in ChatGPT, Google AI Overviews / AI Mode and Microsoft Copilot (2 Python tools: conversational ad planner, answer-adjacent copy linter — both exit 2 on blockers/errors)
 
 **Added December 2026:**
