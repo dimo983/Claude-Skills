@@ -5,7 +5,7 @@ patent, and market intelligence work. Distinct from `product-team/`
 user research (which focuses on customer behavior) and `marketing/`
 competitive analysis (which focuses on positioning).
 
-## Research Skills Overview (6 skills)
+## Research Skills Overview (7 skills)
 
 - **litreview/** — academic/professional literature review: search strategy,
   source assessment, synthesis, citation management. Use when conducting
@@ -25,6 +25,10 @@ competitive analysis (which focuses on positioning).
 - **erasmus-evaluator/** — Erasmus+ KA220 mock evaluation: sub-criterion
   ratings to criterion scores and thresholds, master-plan consistency
   (budget, months, dependencies, figures), form-text lint.
+
+- **erasmus-hed/** — writes or reworks a full KA220-HED application: partner
+  checks, intervention logic, master tables, form text, Word with comments and
+  Excel. Uses erasmus-evaluator for the checks. No scripts.
 
 - **patent/** — patent research and IP landscape mapping: prior art
   search, claim mapping, landscape visualization, freedom-to-operate
@@ -71,4 +75,4 @@ Each skill must:
 ---
 
 **Last Updated:** May 2026
-**Skills Deployed:** 6 research skills
+**Skills Deployed:** 7 research skills
