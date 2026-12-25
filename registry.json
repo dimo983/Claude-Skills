@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-19T14:33:07+00:00",
+  "generated_at": "2026-12-25T21:01:43+00:00",
   "repository": "claude-skills",
-  "skill_count": 414,
+  "skill_count": 415,
   "domain_count": 21,
   "domains": [
     "business-growth",
@@ -6567,6 +6567,26 @@
       "path": "research/erasmus-evaluator",
       "has_scripts": true,
       "has_references": true
+    },
+    {
+      "name": "erasmus-hed",
+      "domain": "research",
+      "description": "Write or rework a full Erasmus+ KA220-HED application, from idea and partner files to a checked Word form with comments and Excel master tables. Use when drafting, revising or finalising a KA220-HED proposal.",
+      "tags": [
+        "erasmus",
+        "ka220",
+        "ka220-hed",
+        "higher-education",
+        "eu-funding",
+        "proposal-writing",
+        "work-plan",
+        "budget"
+      ],
+      "version": "1.0.0",
+      "updated": "2026-12-25",
+      "path": "research/erasmus-hed",
+      "has_scripts": false,
+      "has_references": false
     },
     {
       "name": "grant-section-writer",

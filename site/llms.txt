@@ -1,6 +1,6 @@
 # Claude Skills
 
-> The Universal AI Skills Library -- 414 production-ready skills across 21 domains with 1102 Python automation tools.
+> The Universal AI Skills Library -- 415 production-ready skills across 21 domains with 1102 Python automation tools.
 
 Website: https://borghei.github.io/Claude-Skills
 Repository: https://github.com/borghei/Claude-Skills
@@ -38,7 +38,7 @@ python your-project/senior-backend/scripts/api_scaffolder.py --help
 - Product: 15 skills, 49 tools
 - Project Management: 74 skills, 94 tools
 - Compliance: 27 skills, 56 tools
-- Research: 6 skills, 17 tools
+- Research: 7 skills, 17 tools
 - Research Ops: 5 skills, 16 tools
 - Sales: 5 skills, 19 tools
 - Tools: 12 skills, 27 tools
@@ -425,6 +425,7 @@ python your-project/senior-backend/scripts/api_scaffolder.py --help
 - [Soc2 Compliance Expert](https://borghei.github.io/Claude-Skills/skills/ra-qm-team/soc2-compliance-expert.html): SOC 2 Type I and Type II readiness against the Trust Services Criteria. Scores a controls file for gaps, audits an...
 - [Dossier](https://borghei.github.io/Claude-Skills/skills/research/dossier.html): Builds structured intelligence dossiers on companies, people, markets or domains and checks the research behind...
 - [Erasmus Evaluator](https://borghei.github.io/Claude-Skills/skills/research/erasmus-evaluator.html): Pre-evaluate an Erasmus+ KA220 Cooperation Partnership proposal the way an expert evaluator scores it: rate every...
+- [Erasmus Hed](https://borghei.github.io/Claude-Skills/skills/research/erasmus-hed.html): Write or rework a full Erasmus+ KA220-HED application, from idea and partner files to a checked Word form with...
 - [Grant Section Writer](https://borghei.github.io/Claude-Skills/skills/research/grant-section-writer.html): Draft the core sections of any grant proposal one at a time: requirements checklist from the call, statement of...
 - [Grants](https://borghei.github.io/Claude-Skills/skills/research/grants.html): Grant writing and proposal architecture: funder fit, proposal structure, budget design, and fit scoring from your...
 - [Litreview](https://borghei.github.io/Claude-Skills/skills/research/litreview.html): Literature review for academic and R&D research: search strategy, source assessment, synthesis, and citation...

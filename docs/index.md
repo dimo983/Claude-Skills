@@ -10,7 +10,7 @@ Production-ready skill packages that bundle domain expertise, best practices, an
 
 <div class="stats" markdown>
 <div class="stat">
-<div class="number">414</div>
+<div class="number">415</div>
 <div class="label">Skills</div>
 </div>
 <div class="stat">
@@ -182,7 +182,7 @@ The LinkedIn suite: story interviews, planning, post writing, humanizing, commen
 
 | | |
 |---|---|
-| **414 Skills** | Production-ready expertise across 21 professional domains. Project Management is the most-used (74 skills). |
+| **415 Skills** | Production-ready expertise across 21 professional domains. Project Management is the most-used (74 skills). |
 | **1,102 Python Tools** | CLI scripts for code quality, SEO, DCF valuation, compliance auditing, flow metrics, capacity planning, statistical testing, clinical study sizing -- all standard library, no ML dependencies |
 | **16 Agents** | One per job (tech lead, data analyst, growth marketer, compliance officer, etc.); each runs its skills' tools end to end and returns one verdict |
 | **6 Subagents** | Autonomous Claude Code agents for code review, security audit, QA, docs, changelog, and git workflows |

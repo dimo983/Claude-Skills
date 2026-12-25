@@ -4,7 +4,7 @@ title: Skill Catalog
 
 # Skill Catalog
 
-414 production-ready skills across 21 domains, each with Python CLI tools, reference guides, and templates.
+415 production-ready skills across 21 domains, each with Python CLI tools, reference guides, and templates.
 
 ## Domains at a Glance
 
@@ -18,7 +18,7 @@ title: Skill Catalog
 | Business Growth | 21 | 69 | [View all](business.md#business-growth) |
 | Legal (Experimental) | 17 | 35 | [View all](legal.md) |
 | Product Team | 15 | 49 | [View all](product.md) |
-| Research (new) | 6 | 17 | [View all](research.md) |
+| Research (new) | 7 | 17 | [View all](research.md) |
 | Personal Productivity | 14 | 19 | [View all](other.md) |
 | Vertical Advisors | 7 | 7 | [View all](other.md) |
 | Data & Analytics | 8 | 35 | [View all](other.md#data--analytics) |
@@ -31,7 +31,7 @@ title: Skill Catalog
 | Tools — LinkedIn suite (new) | 12 | 27 | [View all](tools.md) |
 | Finance | 4 | 13 | [View all](business.md#finance) |
 | Workflow (meta-skills) | 3 | 4 | [View all](other.md) |
-| **Total** | **414** | **1,102** | |
+| **Total** | **415** | **1,102** | |
 
 ## Skill Package Structure
 

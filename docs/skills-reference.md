@@ -1,6 +1,6 @@
 # Skills Reference
 
-Complete reference for **414 skills across 21 domains**. Each skill is a self-contained package with documentation (`SKILL.md`), Python CLI tools (`scripts/`), knowledge bases (`references/`), and user templates (`assets/`).
+Complete reference for **415 skills across 21 domains**. Each skill is a self-contained package with documentation (`SKILL.md`), Python CLI tools (`scripts/`), knowledge bases (`references/`), and user templates (`assets/`).
 
 > **Note:** The per-domain tables below are the canonical listing and are generated against `cli/skills.json`. The dated *Additions* sections that follow are a historical changelog — the skills they mention also appear in their domain table.
 
@@ -739,7 +739,7 @@ Internal operating machinery — capacity, process, vendors, spend, and internal
 | [internal-comms](https://github.com/borghei/Claude-Skills/blob/main/business-operations/internal-comms/SKILL.md) | Sequence and pressure-test reorg, policy, and product announcements | 3 |
 | [knowledge-ops](https://github.com/borghei/Claude-Skills/blob/main/business-operations/knowledge-ops/SKILL.md) | Knowledge-base staleness, ownership gaps, orphans, duplication, findability | 3 |
 
-## Research (6)
+## Research (7)
 
 Academic and formal research work — systematic reviews, funding, IP, and intelligence briefings. Distinct from [Research Ops](#research-ops-5), which is the applied/operational side.
 
@@ -749,6 +749,7 @@ Academic and formal research work — systematic reviews, funding, IP, and intel
 | [grants](https://github.com/borghei/Claude-Skills/blob/main/research/grants/SKILL.md) | Funder fit scoring, proposal structure validation, budget realism checks | 3 |
 | [grant-section-writer](https://github.com/dimo983/claude-skills/blob/main/research/grant-section-writer/SKILL.md) | Six section playbooks (need, design, evaluation, capacity, budget, call checklist) with a KA220 field mapping | - |
 | [erasmus-evaluator](https://github.com/dimo983/claude-skills/blob/main/research/erasmus-evaluator/SKILL.md) | Erasmus+ KA220 mock evaluation, work-plan consistency, form-text lint | 3 |
+| [erasmus-hed](https://github.com/dimo983/claude-skills/blob/main/research/erasmus-hed/SKILL.md) | Full KA220-HED application workflow: partner checks, master tables, form text, Word and Excel files | - |
 | [patent](https://github.com/borghei/Claude-Skills/blob/main/research/patent/SKILL.md) | Prior-art search planning, claim landscape mapping, patentability scoring | 3 |
 | [dossier](https://github.com/borghei/Claude-Skills/blob/main/research/dossier/SKILL.md) | Dossier outlines, source triangulation, fact/inference separation | 3 |
 

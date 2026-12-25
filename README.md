@@ -3,7 +3,7 @@
 </p>
 
 <h1 align="center">Claude Skills</h1>
-<p align="center"><b>414 skills that turn your AI assistant into a specialist: board prep, product planning, compliance audits, code review, marketing and the rest of the business.</b></p>
+<p align="center"><b>415 skills that turn your AI assistant into a specialist: board prep, product planning, compliance audits, code review, marketing and the rest of the business.</b></p>
 
 <p align="center">
   <a href="https://github.com/borghei/Claude-Skills/stargazers"><img src="https://img.shields.io/github/stars/borghei/Claude-Skills?style=social" alt="GitHub Stars"></a>
@@ -12,7 +12,7 @@
   <img src="https://img.shields.io/badge/Works_with-11_AI_assistants-orange.svg" alt="Works with 11 AI assistants">
 </p>
 <p align="center">
-  <img src="https://img.shields.io/badge/Skills-414-brightgreen.svg" alt="414 Skills">
+  <img src="https://img.shields.io/badge/Skills-415-brightgreen.svg" alt="415 Skills">
   <img src="https://img.shields.io/badge/Domains-21-blue.svg" alt="21 Domains">
   <img src="https://img.shields.io/badge/Agents-16-purple.svg" alt="16 Agents">
   <img src="https://img.shields.io/badge/Python_Tools-1,102-informational.svg" alt="1,102 Python Tools">
@@ -101,7 +101,7 @@ Install any of them with `/plugin install <name>@claude-code-skills`; the plugin
 
 **Compliance and legal:** [Compliance & Quality (27)](ra-qm-team/) · [Legal (17)](legal/)
 
-**Content and everyday work:** [Marketing (47)](marketing/) · [LinkedIn tools (12)](tools/) · [Personal Productivity (14)](personal-productivity/) · [Documents (4)](documents/) · [Markdown to HTML (4)](markdown-html/) · [Research (6)](research/) · [Research Ops (5)](research-ops/) · [Workflow (3)](workflow/)
+**Content and everyday work:** [Marketing (47)](marketing/) · [LinkedIn tools (12)](tools/) · [Personal Productivity (14)](personal-productivity/) · [Documents (4)](documents/) · [Markdown to HTML (4)](markdown-html/) · [Research (7)](research/) · [Research Ops (5)](research-ops/) · [Workflow (3)](workflow/)
 
 [Every skill, with descriptions →](https://borghei.github.io/Claude-Skills/skills/)
 

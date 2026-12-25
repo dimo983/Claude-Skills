@@ -1,13 +1,13 @@
 {
   "name": "claude-skills",
-  "description": "The Universal AI Skills Library — 414 production-ready skills across 21 domains. Project Management is the most-used domain (74 skills).",
+  "description": "The Universal AI Skills Library — 415 production-ready skills across 21 domains. Project Management is the most-used domain (74 skills).",
   "version": "5.1.0",
   "repository": "https://github.com/borghei/Claude-Skills",
   "website": "https://borghei.github.io/Claude-Skills",
   "author": "borghei",
   "license": "MIT + Commons Clause",
-  "total_skills": 414,
-  "updated": "2026-12-19",
+  "total_skills": 415,
+  "updated": "2026-12-25",
   "domains": {
     "business-growth": {
       "count": 21,
@@ -70,7 +70,7 @@
       "tools": 56
     },
     "research": {
-      "count": 6,
+      "count": 7,
       "tools": 17
     },
     "research-ops": {
@@ -7774,6 +7774,29 @@
       "tools": 3,
       "has_references": true,
       "has_assets": true
+    },
+    {
+      "name": "erasmus-hed",
+      "description": "Write or rework a full Erasmus+ KA220-HED application, from idea and partner files to a checked Word form with comments and Excel master tables. Use when drafting, revising or finalising a KA220-HED proposal.",
+      "path": "research/erasmus-hed/SKILL.md",
+      "domain": "research",
+      "category": "research",
+      "subdomain": "",
+      "version": "1.0.0",
+      "license": "MIT + Commons Clause",
+      "tags": [
+        "erasmus",
+        "ka220",
+        "ka220-hed",
+        "higher-education",
+        "eu-funding",
+        "proposal-writing",
+        "work-plan",
+        "budget"
+      ],
+      "tools": 0,
+      "has_references": false,
+      "has_assets": false
     },
     {
       "name": "grant-section-writer",
